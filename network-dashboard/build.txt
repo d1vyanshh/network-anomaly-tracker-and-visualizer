@@ -1,0 +1,37 @@
+﻿src/App.tsx(1,8): error TS6133: 'React' is declared but its value is never read.
+src/components/dashboard/PerformanceDashboard.tsx(6,10): error TS1484: 'GraphState' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/components/dashboard/PerformanceDashboard.tsx(6,22): error TS1484: 'PerformanceMetric' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/components/editor/GraphCanvas.tsx(1,35): error TS6133: 'useEffect' is declared but its value is never read.
+src/components/editor/GraphCanvas.tsx(1,46): error TS1484: 'MouseEvent' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/components/editor/GraphCanvas.tsx(2,10): error TS1484: 'GraphState' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/components/editor/GraphCanvas.tsx(2,22): error TS1484: 'NodeId' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/components/editor/GraphCanvas.tsx(2,30): error TS1484: 'AlgorithmStep' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/components/editor/GraphCanvas.tsx(3,10): error TS1484: 'EditorMode' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/components/editor/PlaybackControls.tsx(2,36): error TS6133: 'SkipBack' is declared but its value is never read.
+src/components/layout/Sidebar.tsx(2,10): error TS1484: 'EditorMode' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/components/layout/Sidebar.tsx(3,76): error TS6133: 'Pause' is declared but its value is never read.
+src/components/layout/Sidebar.tsx(3,83): error TS6133: 'FastForward' is declared but its value is never read.
+src/components/layout/Sidebar.tsx(5,10): error TS1484: 'AlgorithmStep' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/hooks/useAlgorithmRunner.ts(2,10): error TS1484: 'AlgorithmStep' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/hooks/useAlgorithmRunner.ts(2,25): error TS1484: 'AlgorithmGenerator' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/hooks/useAlgorithmRunner.ts(41,3): error TS2304: Cannot find name 'useEffect'.
+src/hooks/useGraphEditor.ts(2,10): error TS1484: 'GraphState' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/hooks/useGraphEditor.ts(2,22): error TS1484: 'GraphNode' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/hooks/useGraphEditor.ts(2,33): error TS1484: 'GraphEdge' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/hooks/useGraphEditor.ts(2,44): error TS1484: 'NodeId' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/lib/algorithms/astar.ts(1,10): error TS1484: 'GraphState' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/lib/algorithms/astar.ts(1,22): error TS1484: 'AlgorithmStep' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/lib/algorithms/astar.ts(1,37): error TS1484: 'NodeId' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/lib/algorithms/astar.ts(1,45): error TS1484: 'GraphNode' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/lib/algorithms/bellmanford.ts(1,10): error TS1484: 'GraphState' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/lib/algorithms/bellmanford.ts(1,22): error TS1484: 'AlgorithmStep' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/lib/algorithms/bellmanford.ts(1,37): error TS1484: 'NodeId' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/lib/algorithms/comparator.ts(1,10): error TS1484: 'GraphState' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/lib/algorithms/comparator.ts(1,22): error TS1484: 'PerformanceMetric' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/lib/algorithms/dijkstra.ts(1,10): error TS1484: 'GraphState' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/lib/algorithms/dijkstra.ts(1,22): error TS1484: 'AlgorithmStep' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/lib/algorithms/dijkstra.ts(1,37): error TS1484: 'NodeId' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/lib/algorithms/floydwarshall.ts(1,10): error TS1484: 'GraphState' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/lib/algorithms/floydwarshall.ts(1,22): error TS1484: 'AlgorithmStep' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/lib/algorithms/floydwarshall.ts(1,37): error TS1484: 'NodeId' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/lib/algorithms/floydwarshall.ts(1,37): error TS6133: 'NodeId' is declared but its value is never read.
